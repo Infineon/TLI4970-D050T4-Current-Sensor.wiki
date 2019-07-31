@@ -8,7 +8,7 @@ A small leadless package (QFN-like) allows for standard SMD assembly.
 Key features are a AC & DC measurement range up to ±50 A, highly accurate over temperature range and lifetime of max. 1.0 % (0 h), 1.6 % (over lifetime) of indicated value, low offset error (max. 25 mA at room temperature) and a high magnetic stray field suppression. Additionally, the sensor has fast over current detection with configurable threshold and a galvanic isolation up to 2.5 kV max. rated isolation voltage. The sensor has a 16 bit digital SPI output (13 bit current value).
 
 * Link to [Datasheet](https://www.infineon.com/dgdl/Infineon-TLI4970-D050T4-DS-v01_01-EN.pdf?fileId=5546d4625607bd1301562c43e04f38ad)
-* Link to [Product Page](https://www.infineon.com/cms/en/product/sensor/magnetic-current-sensor/tli4970-d050t4/)
+* Link to [Product Page](https://www.infineon.com/cms/en/product/sensor/current-sensors/tli4970-d050t4/)
 
 ## Additional Information
 * Supply voltage is max. 3.6 V, please refer to the [TLI4970-D050T4 datasheet](https://www.infineon.com/dgdl/Infineon-TLI4970-D050T4-DS-v01_01-EN.pdf?fileId=5546d4625607bd1301562c43e04f38ad) for more details about maximum ratings
